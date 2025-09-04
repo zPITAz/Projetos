@@ -1,0 +1,24 @@
+/*Aplica estilos ao corpo basico da pagina*/
+body{
+    background-color: rgb(191, 250, 190); /*Cor de fundo*/
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px; /*Espaço interno da pagina*/
+}
+
+/*Estilos para o cabeçalho do site*/
+header{
+    background-color: rgb(12, 213, 96);
+    padding: 20px; /*espaçamento interno*/
+    border-radius: 8px; /*bordas arredondadas*/
+    margin-bottom: 30px; /*espaço abaixo do cabeçalho*/
+}
+
+#externo{
+    color: rgb(0, 8, 3); /*cor do texto*/
+    font-size: 17px; /*Tamanho da fonte*/
+    background-color: rgb(96, 251, 160);
+    padding: 10px; /*espaçamento interno*/
+    border-left: 6px solid rgb(0, 165, 0);
+    border-radius: 5px;
+}

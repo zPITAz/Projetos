@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Trabalho Avaliativo - Programação Web I</title>
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, sans-serif;
+      color: #333;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: rgb(82, 89, 226);
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .destaque {
+      font-weight: bold;
+      font-style: italic;
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin: 10px 0;
+      padding-left: 25px;
+    }
+
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin: 20px auto;
+ 
+    }
+
+    table, th, td {
+      border: 1px solid black;
+    }
+
+    th, td {
+      padding: 8px;
+      text-align: center;
+    }
+
+    form {
+      width: 50%;
+      margin: 20px auto;
+      padding: 15px;
+      border: 2px solid #333;
+      border-radius: 8px;
+      background-color: #fff;
+    }
+
+    form label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .opcoes {
+      margin-left: 15px;
+      margin-top: 5px;
+    }
+
+    .opcoes label {
+      display: block;
+      font-weight: normal;
+    }
+
+    input, select, button {
+      margin-top: 5px;
+      padding: 5px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      width: auto;
+    }
+
+    button {
+      background-color: #2d0bc4;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    
+    }
+
+    button:hover {
+      background-color: rgb(34, 8, 151);
+    }
+
+    .btns {
+      margin: 15px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bem-vindo ao Trabalho Avaliativo</h1>
+
+  <p>Este é um exemplo de página feita para a disciplina de <span class="destaque">Programação Web I</span>.</p>
+  <p>Aqui você vai encontrar elementos básicos de HTML, estilização em CSS e interatividade com JavaScript.</p>
+
+  <h2>Listas</h2>
+  <ol type="I">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ol>
+
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+
+  <h2 style="text-align:center;">Imagem</h2>
+  <div style="text-align:center;">
+    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXlheGlzZXFiMXRtZW12MWNvbDA4aHNjNjZza3drNjFmNHZ6bXM1ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif" alt="Exemplo de Imagem">
+  </div>
+
+  <h2 style="text-align: center;">Tabela</h2>
+  <table>
+    <tr>
+      <th>Nome</th>
+      <th>Idade</th>
+      <th>Email</th>
+    </tr>
+    <tr>
+      <td>Ana</td>
+      <td>20</td>
+      <td>ana@email.com</td>
+    </tr>
+    <tr>
+      <td>João</td>
+      <td>22</td>
+      <td>joao@email.com</td>
+    </tr>
+    <tr>
+      <td>Maria</td>
+      <td>19</td>
+      <td>maria@email.com</td>
+    </tr>
+  </table>
+
+  <h2 style="text-align: center;">Formulário de Cadastro</h2>
+  <form id="formCadastro">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" required>
+
+    <label for="idade">Idade:</label>
+    <input type="number" id="idade" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label>Gênero:</label>
+    <div class="opcoes">
+      <label><input type="radio" name="genero" value="Masculino"> Masculino</label>
+      <label><input type="radio" name="genero" value="Feminino"> Feminino</label>
+      <label><input type="radio" name="genero" value="Feminino"> Outros</label>
+    </div>
+
+    <label>Áreas de Interesse:</label>
+    <div class="opcoes">
+      <label><input type="checkbox" value="Front-end"> Front-end</label>
+      <label><input type="checkbox" value="Back-end"> Back-end</label>
+      <label><input type="checkbox" value="Banco de Dados"> Full-stack</label>
+    </div>
+
+    <label for="formacao">Formação:</label>
+    <select id="formacao">
+      <option value="fundamental">Ensino Fundamental</option>
+      <option value="medio">Ensino Médio</option>
+      <option value="superior">Ensino Superior</option>
+    </select>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div class="btns">
+    <button onclick="alterarTexto()">Alterar Texto</button>
+    <button onclick="mudarCor()">Mudar Cor de Fundo</button>
+    <button onclick="mostrarData()">Mostrar Data e Hora</button>
+  </div>
+
+  <p id="paragrafoExtra">Clique no botão para alterar este texto!</p>
+  <p id="dataHora"></p>
+
+  <script>
+    function alterarTexto() {
+      document.getElementById("paragrafoExtra").innerText = "O texto foi alterado com sucesso!";
+    }
+
+    function mudarCor() {
+      const cores = ["#f0f8ff", "#ffe4e1", "#e6ffe6", "#fffacd"];
+      document.body.style.backgroundColor = cores[Math.floor(Math.random() * cores.length)];
+    }
+
+    function mostrarData() {
+      const agora = new Date();
+      document.getElementById("dataHora").innerText = "Data e hora atual: " + agora.toLocaleString();
+    }
+
+    document.getElementById("formCadastro").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const nome = document.getElementById("nome").value;
+      const idade = document.getElementById("idade").value;
+      const email = document.getElementById("email").value;
+
+      if (!nome || !idade || !email) {
+        alert("Por favor, preencha todos os campos obrigatórios!");
+      } else {
+        alert("Cadastro realizado com sucesso!");
+      }
+    });
+  </script>
+
+</body>
+</html>

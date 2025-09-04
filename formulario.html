@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form>
+
+        <h2>Formulario de cadastro</h2>
+        <!--Input de texto-->
+        <label>Nome</label>
+        <Input type="text" nome="nome" placeholder="Digite o nome"/>
+        <!--Input de Idade-->
+        <br><br>
+        <label>Idade</label>
+        <input type="number" nome="idade" placeholder="Digite a idade"
+            min="1" max="100"/>
+        <br><br>
+        <!--Radiobutton-->
+        <p>Gênero</p>
+        <input type="radio" id="masculino" nome="gen" value="Masculino">
+        <label for="masculino">Masculino</label><br>
+        <input type="radio" id="feminino" nome="gen" value="Feminino">
+        <label for="feminino">Feminino</label><br>
+        <input type="radio" id="outro" nome="gen" value="Outro">
+        <label for="outro">Outro</label><br><br>
+
+        <!--Select-->
+        <label for="formacao">Formação</label>
+        <select id="formacao" nome="formacao">
+            <option value="tecnico">Curso Técnico</option>
+            <option value="sup">Curso Superior</option>
+            <option value="espec">Especialização</option>
+            <option value="mestrado">Mestrado</option>
+            <option value="doutorado">Doutorado</option>
+
+        </select><br><br>
+
+        <!--Checkbox-->
+        <p>Área de interesse</p>
+        <input type="checkbox" id="tec" name="interesse" value="tecnologia">
+        <label for="tec">Tecnologia</label><br>
+        <input type="checkbox" id="edu" name="interesse" value="educacao">
+        <label for="edu">Educação</label><br>
+        <input type="checkbox" id="saude" name="interesse" value="saude">
+        <label for="saude">Saúde</label><br><br>
+        <button><a href="formulario2.html">CLIQUE PARA PROSSEGUIR</a></button>
+    
+    </form>
+    
+</body>
+</html> 

@@ -1,0 +1,61 @@
+/*Estilos base - mobile first*/
+:root{
+    --bg: #0f172a; /*cor de fundo*/
+    --card: #111827; /*Cor dos cards*/
+    --text: #e5e7eb; /*Cor do texto*/
+    --accent: #60a5fa; /*Cor de destaque botões*/
+}
+
+body{
+    margin: 0; /*Remove margem padrão*/
+    font-family: system-ui, -apple-system,Segoe UI, Roboto, Arial, sans-serif;
+    color: var(--text); /*Cor do texto*/
+    background: linear-gradient(180deg,  #0b1220, var(--bg)); /*Gradiente*/
+}
+header{
+    padding: 16px; /*Espaçamento interno*/
+    border-bottom: 1px solid #1f2937; /*Linha inferior*/
+    display: flex; /*Layout flexivel*/
+    align-items: center; /*Alinha verticalmente*/
+    justify-content: space-between; /*Espaço entre itens*/
+    gap: 12px; /*Espaço entre elementos*/
+}
+.brand{
+    font-weight: 700; /*Marca a Letra*/
+    letter-spacing: .5px; /*Espaamento entre as letras*/
+}
+nav{
+    display: flex;
+    gap: 8px; /*Espaçamento entre elementos de cabeçalho*/    
+}
+nav a{
+    text-decoration: none; /*Remove o Sublinhado*/
+    color: var(--text); /*Cor do texto*/
+    padding: 8px 10px; /*Espaçamento interno do link*/
+    border-radius: 8px; /*Bordas Arredondadas*/
+}
+nav a:hover{
+    background: #1f2937;
+}
+.container{
+    padding: 16px; /*Espaçamento interno da página*/
+    max-width: 1100px; /*Limite largura maxima*/
+    margin: 0 auto; /*Centraliza na horizontal*/
+}
+.hero{
+    /*radial-gradient cria um gradiente circular que irradia a partir de um ponto*/
+    /*1000px 300px: define o tamanho do gradiente no eixo horizontal e vertical*/
+    /*at 50% 0%: define o ponto central do gradiente*/
+    /*#1e293b: cor inicial do gradiente*/
+    /*rgba(,0,0,0,0), 60%: a cor final é transparente, ela chega ao fim da elipse em 60%*/
+    background: radial-gradient(1000px 300px at 50% 0%, #1e293b 0%, rgba(0,0,0,0) 60%); 
+    border: 1px solid #1f2937; /*borda do bloco hero*/
+    border-radius: 18px; /*Arredonda cantos*/
+    padding: 20px; /*Espaçamento interno*/
+    margin-bottom: 16px; /*Espaçamento inferior*/
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr; /*1 coluna: mobile*/
+    gap: 12px;
+}

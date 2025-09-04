@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <header>
+        <div class="brand">Minha Página</div>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <div>
+                <h1>Exemplo de Media Queries</h1>
+                <p>
+                    Redimensione a janela: No mobile fica 1 coluna, a partir de 600px viram 2 colunas e a partir de 900px, 3 colunas.
+                    O cabeçalho e o bloco hero também se adaptam.
+                </p>
+                <a class="btn" href="#">Chamar Ação</a>
+            </div>
+            <div class="card">
+                <strong>Dica</strong><br>
+                Use "mobile first": estilos base para teclas pequenas e 
+                <code>@media (min-width: ...)</code> para ir melhorando
+                em telas maiores. 
+            </div>
+
+        </section>
+        <section class="grid">
+            <article class="card"><h3>Card 1</h3><p>Conteudo Card 1</p></article>
+            <article class="card"><h3>Card 1</h3><p>Conteudo Card 2</p></article>
+            <article class="card"><h3>Card 1</h3><p>Conteudo Card 3</p></article>
+            <article class="card"><h3>Card 1</h3><p>Conteudo Card 4</p></article>
+            <article class="card"><h3>Card 1</h3><p>Conteudo Card 5</p></article> 
+            <article class="card"><h3>Card 1</h3><p>Conteudo Card 6</p></article>
+        </section>
+    </main>  
+</body>
+</html>
